@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Snake Game</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="game-container">
+        <header class="game-header">
+            <h1>AI Snake Game</h1>
+            <div class="score-display">
+                <span id="score">Score: 0</span>
+                <span id="length">Length: 1</span>
+                <span id="speed">Speed: 1</span>
+            </div>
+        </header>
+        
+        <div class="game-area">
+            <canvas id="gameCanvas" width="400" height="400"></canvas>
+            
+            <div class="game-controls">
+                <div class="control-section">
+                    <h3>Controls</h3>
+                    <p>Use arrow keys or WASD to move</p>
+                    <button id="pauseBtn">Pause</button>
+                    <button id="restartBtn">Restart</button>
+                    <button id="helpBtn">Help (F1)</button>
+                </div>
+                
+                <div class="ai-section">
+                    <h3>AI Assistant</h3>
+                    <label>
+                        <input type="checkbox" id="hintsToggle" checked>
+                        Show AI Hints
+                    </label>
+                    <label>
+                        <input type="checkbox" id="statsToggle">
+                        Show Live Stats
+                    </label>
+                </div>
+            </div>
+        </div>
+        
+        <div id="gameOverScreen" class="game-over hidden">
+            <h2>Game Over!</h2>
+            <div class="final-stats">
+                <p>Final Score: <span id="finalScore">0</span></p>
+                <p>Final Length: <span id="finalLength">1</span></p>
+                <p>High Score: <span id="highScore">0</span></p>
+            </div>
+            <button id="playAgainBtn">Play Again</button>
+        </div>
+        
+        <div id="helpOverlay" class="help-overlay hidden">
+            <div class="help-content">
+                <h2>Game Controls & Shortcuts</h2>
+                <div class="help-sections">
+                    <div class="help-section">
+                        <h3>Movement</h3>
+                        <p>Arrow Keys or WASD - Move snake</p>
+                    </div>
+                    <div class="help-section">
+                        <h3>Game Controls</h3>
+                        <p>P - Pause/Resume game</p>
+                        <p>R - Restart game</p>
+                        <p>H - Toggle AI hints</p>
+                        <p>T - Toggle live stats</p>
+                    </div>
+                    <div class="help-section">
+                        <h3>Game Over Screen</h3>
+                        <p>Enter/Space - Play again</p>
+                        <p>Escape - Close game over screen</p>
+                    </div>
+                </div>
+                <button id="closeHelpBtn">Close (Escape)</button>
+            </div>
+        </div>
+    </div>
+
+    <script type="module" src="js/main.js"></script>
+</body>
+</html>
