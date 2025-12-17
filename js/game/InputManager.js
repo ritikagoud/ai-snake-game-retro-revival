@@ -54,11 +54,8 @@ export class InputManager {
         const key = event.key.toLowerCase();
         
         // Prevent key repeat
-        if (this.keysPressed.has(key)) {
-            return;
-        }
-        
-        this.keysPressed.add(key);
+        if (event.repeat) return;
+
         
         // Handle direction input
         const direction = this.getDirectionFromKey(key);
@@ -76,9 +73,9 @@ export class InputManager {
      * @param {KeyboardEvent} event - Keyboard event
      */
     handleKeyUp(event) {
-        const key = event.key.toLowerCase();
-        this.keysPressed.delete(key);
-    }
+    // not needed
+}
+
 
     /**
      * Convert key to direction

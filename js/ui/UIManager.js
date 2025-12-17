@@ -217,7 +217,7 @@ export class UIManager {
                 <p style="font-size: 0.8rem;">Best Survival: ${longestTime}</p>
             `;
         }
-        }
+        
         
         additionalStats.innerHTML = statsHTML;
     }

@@ -279,9 +279,9 @@ export class GameEngine {
         this.renderFood();
         
         // Render AI hints if enabled
-        if (this.hintSystem && this.hintSystem.areHintsEnabled()) {
-            this.hintSystem.render(this.ctx, this.snake.getHead(), this.snake.getBody());
-        }
+   //    if (this.hintSystem && this.hintSystem.areHintsEnabled()) {
+     //       this.hintSystem.render(this.ctx, this.snake.getHead(), this.snake.getBody());
+   //     }
     }
 
     /**
@@ -403,10 +403,12 @@ export class GameEngine {
      * @param {string} direction - New direction
      */
     changeDirection(direction) {
-        if (this.gameState === 'running' && this.snake) {
-            this.snake.changeDirection(direction);
-        }
+    if (this.gameState === 'running' && this.snake) {
+        this.snake.changeDirection(direction);
+
     }
+}
+
 
     /**
      * Handle game control input (called by InputManager)
